@@ -1,0 +1,23 @@
+{
+  "botToken": "",
+  "chatId": "",
+  "siteName": "Meeting Access",
+  "timezone": "",
+  "reportTime": "21:00",
+  "trackVisits": true,
+  "geoLookup": true,
+  "geoLocalFallback": true,
+  "instant": {
+    "visits": true,
+    "downloads": true
+  },
+  "dailyReport": true,
+  "dailyReportEmpty": true,
+  "startupMessage": false,
+  "botEnabled": true,
+  "retentionDays": 0,
+  "trustProxy": false,
+  "publicUrl": "",
+  "host": "",
+  "port": 3000
+}

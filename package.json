@@ -1,0 +1,18 @@
+{
+  "name": "meeting-access-site",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Meeting-access site with automatic Telegram visit and download reports.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "start:local": "node server.js --open",
+    "serve": "node server.js",
+    "daily": "node server.js daily",
+    "report": "node server.js report today",
+    "test-telegram": "node server.js test-telegram"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
